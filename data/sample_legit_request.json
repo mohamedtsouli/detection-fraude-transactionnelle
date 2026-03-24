@@ -1,0 +1,18 @@
+{
+  "amount": 11.98,
+  "hour": 16.0,
+  "distance_from_home": 23.64,
+  "distance_from_last_transaction": 7.4,
+  "ratio_to_median_purchase_price": 2.126,
+  "used_chip": 1.0,
+  "used_pin_number": 1.0,
+  "online_order": 0.0,
+  "foreign_transaction": 0.0,
+  "high_risk_country": 0.0,
+  "velocity_1h": 1.0,
+  "velocity_24h": 3.0,
+  "merchant_risk_score": 0.08,
+  "device_trust_score": 0.813,
+  "weekend_transaction": 0.0,
+  "customer_tenure_days": 643.0
+}
